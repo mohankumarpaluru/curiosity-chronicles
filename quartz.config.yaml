@@ -8,6 +8,7 @@ configuration:
     provider: google
     tagId: G-ZXNWEHFMD2
   baseUrl: chronicles.runs-on.dev
+  publishAssets: referenced
   ignorePatterns:
     - private
     - templates
@@ -15,6 +16,7 @@ configuration:
     - "**/private"
     - Private
     - "**/Private"
+    - "**/Excalidraw/Scripts"
   theme:
     typography:
       header: Montserrat
@@ -96,6 +98,13 @@ plugins:
         categoryId: DIC_kwDOL9hH7M4CiOPg
         darkTheme: transparent_dark
         lightTheme: light
+
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
 
   - source: "@quartz-community/footer"
     options:
