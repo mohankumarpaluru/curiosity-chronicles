@@ -1,0 +1,36 @@
+{
+  "name": "share-link",
+  "version": "1.0.0",
+  "description": "Copies the canonical sharing link for the current page.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js"
+    }
+  },
+  "peerDependencies": {
+    "preact": "^10.28.0"
+  },
+  "quartz": {
+    "name": "share-link",
+    "displayName": "Share Link",
+    "category": [
+      "component"
+    ],
+    "defaultOptions": {
+      "baseUrl": "https://mohan.is-a.dev/curiosity"
+    },
+    "components": {
+      "ShareLink": {
+        "displayName": "Share Link",
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 11
+      }
+    }
+  }
+}

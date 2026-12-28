@@ -1,3 +1,10 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Align the ArticleTitle + ShareLink flex group (defined via layout.groups.titleRow)
+.flex-component:has(.article-title) {
+  margin-top: 2rem;
+
+  .article-title {
+    margin-top: 0;
+  }
+}

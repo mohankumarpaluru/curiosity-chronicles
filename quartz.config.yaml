@@ -63,6 +63,24 @@ plugins:
       # Keep v4 behavior; set true to enable task checkbox rendering
       enableCheckbox: false
 
+  - source: "@quartz-community/article-title"
+    layout:
+      group: titleRow
+      groupOptions:
+        align: center
+
+  - source: ./plugins/share-link
+    enabled: true
+    options:
+      baseUrl: "https://mohan.is-a.dev/curiosity"
+    layout:
+      position: beforeBody
+      priority: 11
+      group: titleRow
+      groupOptions:
+        align: center
+        shrink: false
+
   - source: "@quartz-community/tag-list"
     enabled: true
 
@@ -87,3 +105,10 @@ plugins:
         Email: "mailto:mohankumarpaluru@gmail.com"
         LinkedIn: "https://www.linkedin.com/in/mohankumarpaluru"
         GitHub: "https://github.com/mohankumarpaluru"
+
+layout:
+  groups:
+    titleRow:
+      priority: 10
+      direction: row
+      gap: 1rem
