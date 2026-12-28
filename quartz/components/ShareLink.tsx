@@ -8,12 +8,13 @@ const ShareLink: QuartzComponent = ({ fileData, displayClass }: QuartzComponentP
   return (
     <div
       role="button"
-      tabindex="0"
+      tabindex={0}
       class={classNames(displayClass, "share-button")}
       data-share-url={shareUrl}
       aria-label="Copy sharing link"
       title="Copy sharing link (mohan.is-a.dev)"
-      onclick={`
+      {...({
+        onclick: `
         var btn = this;
         var url = btn.getAttribute('data-share-url');
         navigator.clipboard.writeText(url).then(function() {
@@ -23,7 +24,8 @@ const ShareLink: QuartzComponent = ({ fileData, displayClass }: QuartzComponentP
         }).catch(function(err) {
           console.error('Failed to copy', err);
         });
-      `}
+      `,
+      } as Record<string, unknown>)}
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
