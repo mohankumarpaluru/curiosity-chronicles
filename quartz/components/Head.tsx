@@ -39,7 +39,7 @@ export default (() => {
     const generatedUrl = isNotFound
       ? url.toString()
       : joinSegments(url.toString(), encodeURI(simplifySlug(fileData.slug!)))
-    const pageUrl = generatedUrl.replace("curiosity.trixter.eu.org", "mohan.is-a.dev/curiosity")
+    const pageUrl = generatedUrl.replace("chronicles.runs-on.dev", "mohan.is-a.dev/curiosity")
     // Notes (not the home page, folder or tag pages) are articles.
     const isArticle =
       !isNotFound &&

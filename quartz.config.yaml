@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: google
     tagId: G-ZXNWEHFMD2
-  baseUrl: curiosity.trixter.eu.org
+  baseUrl: chronicles.runs-on.dev
   ignorePatterns:
     - private
     - templates
@@ -101,7 +101,7 @@ plugins:
     options:
       links:
         Discord Community: null
-        RSS: "https://curiosity.trixter.eu.org/index.xml"
+        RSS: "https://chronicles.runs-on.dev/index.xml"
         Email: "mailto:mohankumarpaluru@gmail.com"
         LinkedIn: "https://www.linkedin.com/in/mohankumarpaluru"
         GitHub: "https://github.com/mohankumarpaluru"
